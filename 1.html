@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title id="tituloAba">O que é JavaScript?</title>
+</head>
+<body>
+
+    <h1 id="titulo">O que é JavaScript?</h1>
+
+    <p id="texto">
+        JavaScript foi criado para tornar as páginas da web mais interativas e dinâmicas.
+        Ele permite adicionar animações, validar formulários e responder às ações do usuário.
+
+        <br><br>
+
+        No navegador, o JavaScript manipula elementos da página HTML.
+        Já no servidor, com Node.js, ele pode processar dados e criar aplicações completas.
+
+        <br><br>
+
+        O navegador executa JavaScript em um ambiente chamado sandbox,
+        que limita o acesso ao computador do usuário por segurança.
+
+        <br><br>
+
+        Alguns objetos globais importantes são:
+        document, console e alert.
+    </p>
+
+    <p id="hora"></p>
+
+    <script>
+        console.log("JavaScript funcionando!");
+
+        alert("Bem-vindo à página sobre JavaScript!");
+
+        let agora = new Date();
+
+        document.getElementById("hora").innerHTML =
+            "Hora atual: " + agora.toLocaleTimeString();
+    </script>
+
+</body>
+</html>
+```

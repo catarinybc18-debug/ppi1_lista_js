@@ -1,0 +1,93 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipos de Variáveis em JavaScript</title>
+</head>
+<body>
+
+    <h1 id="titulo">Tipos de Variáveis em JavaScript</h1>
+
+    <button id="botao" onclick="mostrarTipos()">
+        Mostrar Tipos e Operações
+    </button>
+
+    <h2>Tipos das Variáveis</h2>
+
+    <p id="pstring"></p>
+    <p id="pnumero"></p>
+    <p id="pboolean"></p>
+    <p id="pundefined"></p>
+    <p id="pnull"></p>
+    <p id="pobject"></p>
+    <p id="parray"></p>
+
+    <h2>Operações entre Tipos</h2>
+
+    <p id="op1"></p>
+    <p id="op2"></p>
+    <p id="op3"></p>
+
+    <script>
+
+        function mostrarTipos() {
+
+            let texto = "JavaScript";
+            let numero = 10;
+            let ativo = true;
+            let indefinido;
+            let vazio = null;
+            let pessoa = {
+                nome: "Ana",
+                idade: 20
+            };
+            let lista = ["Maçã", "Banana", "Uva"];
+
+            document.getElementById("pstring").innerText =
+                "Variável texto: " + typeof texto;
+
+            document.getElementById("pnumero").innerText =
+                "Variável numero: " + typeof numero;
+
+            document.getElementById("pboolean").innerText =
+                "Variável ativo: " + typeof ativo;
+
+            document.getElementById("pundefined").innerText =
+                "Variável indefinido: " + typeof indefinido;
+
+            document.getElementById("pnull").innerText =
+                "Variável vazio: " + typeof vazio;
+
+            document.getElementById("pobject").innerText =
+                "Variável pessoa: " + typeof pessoa;
+
+            document.getElementById("parray").innerText =
+                "Variável lista: " + typeof lista;
+
+            let resultado1 = texto + numero;
+            let resultado2 = ativo * numero;
+            let resultado3 = numero + ativo;
+
+            console.log("texto + numero =", resultado1);
+            console.log("ativo * numero =", resultado2);
+            console.log("numero + ativo =", resultado3);
+
+            document.getElementById("op1").innerText =
+                'texto + numero = "' + resultado1 +
+                '" → O número foi convertido para string e concatenado.';
+
+            document.getElementById("op2").innerText =
+                "ativo * numero = " + resultado2 +
+                " → true vale 1 em operações matemáticas.";
+
+            document.getElementById("op3").innerText =
+                "numero + ativo = " + resultado3 +
+                " → true foi convertido para 1 na soma.";
+        }
+
+    </script>
+
+</body>
+</html>
+```
